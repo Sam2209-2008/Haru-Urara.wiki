@@ -1,1 +1,1 @@
-Welcome to the Haru-Urara wiki!
+It's my Home. Yoooo i m name is Semechi
